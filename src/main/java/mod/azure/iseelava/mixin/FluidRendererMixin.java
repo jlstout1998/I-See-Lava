@@ -24,7 +24,7 @@ public class FluidRendererMixin {
         float opacity = LavaConfig.OPACITY;
  
         // Skip all work for fully opaque lava and for every other fluid.
-        if (opacity < 1f && fluidState.getType().isSame(Fluids.LAVA)) {
+        if (opacity < 1f && fluidState.is(Fluids.LAVA)) {
             // Keeps RGB untouched to preserve vanilla lighting/color behavior.
             int alpha = Math.clamp((int) (ARGB.alpha(color) * opacity), 0, 255);
             color = ARGB.color(alpha, color & 0xFFFFFF);
