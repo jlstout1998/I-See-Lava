@@ -44,7 +44,7 @@ public class SodiumFluidRendererMixin {
         float opacity = LavaConfig.OPACITY;
  
         // Nothing to do for fully opaque lava or other fluids.
-        if (opacity >= 1f || !fluidState.getType().isSame(Fluids.LAVA)) {
+        if (opacity >= 1f || !fluidState.is(Fluids.LAVA)) {
             return;
         }
  
